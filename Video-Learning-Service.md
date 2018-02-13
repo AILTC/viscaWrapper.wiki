@@ -1,5 +1,4 @@
 * [Instructor O assigned Actor K to watch Video V.](#assignV)
-
 wasAssignedVideo(actor, objectID, duration, instructor, authority);
 
 * [Actor K watched Video V.](#watchV)
@@ -9,7 +8,6 @@ watchedVideoClips(actor, objectID, duration, instructor, start, end);
 skippedVideoClips(actor, objectID, duration, instructor, start, end);
 
 * [Actor K took a note on timeline position T.](#noteV)
-
 tookVideoNotes(actor, objectID, duration, instructor, reDuration, reResponse,time);
 
 * [Actor K answered quiz item X embedded in Video V (position T).](#answerV)
