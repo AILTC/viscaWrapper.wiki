@@ -14,7 +14,6 @@ tookVideoNotes(actor, objectID, duration, instructor, reDuration, reResponse,tim
 answeredVideoQuestions(actor, objectID, interactionType, instructor, reDuration, reResponse, reSuccess, parentID, time);
 
 * [Actor K read feedback/hint when answering quiz item X embedded in Video V (position T).](#readV)
-
 readVideoHints(actor, objectID, interactionType, instructor, hint, parentID);
 
 #### Supported versions: 1.x.x or later.
